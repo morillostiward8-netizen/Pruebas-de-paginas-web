@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio Personal</title>
+  <!-- Enlace a nuestra hoja de estilos -->
+ <link rel="stylesheet" href="styles.css">
+  <!-- Fuente moderna de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">&lt;DevPortfolio /&gt;</a>
+      
+      <nav class="nav-links" id="nav-links">
+        <a href="#inicio" class="nav-item active">Inicio</a>
+        <a href="#habilidades" class="nav-item">Habilidades</a>
+        <a href="#proyectos" class="nav-item">Proyectos</a>
+        <a href="#contacto" class="nav-item">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- SECCIÓN HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Disponible para proyectos</span>
+        <h1>Hola, soy <span class="highlight">Stiward Morillo</span></h1>
+        <h2 class="typing-container">Soy <span id="typing-text"></span><span class="cursor">|</span></h2>
+        <p>Construyo experiencias web modernas, rápidas y responsivas combinando diseño limpio con código eficiente.</p>
+        
+        <div class="hero-buttons">
+          <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+          <button id="copy-email-btn" class="btn btn-secondary">Copiar Correo</button>
+        </div>
+        <span id="copy-feedback" class="copy-feedback">¡Correo copiado al portapapeles!</span>
+      </div>
+
+      <!-- Tarjeta visual estilo editor de código -->
+      <div class="code-card">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="file-name">perfil.js</span>
+        </div>
+        <pre><code><span class="keyword">const</span> <span class="variable">desarrollador</span> = {
+  nombre: <span class="string">"Tu Nombre"</span>,
+  rol: <span class="string">"Frontend Developer"</span>,
+  tecnologias: [<span class="string">"HTML5"</span>, <span class="string">"CSS3"</span>, <span class="string">"JavaScript"</span>],
+  apasionado: <span class="boolean">true</span>,
+  saludar: <span class="keyword">function</span>() {
+    <span class="keyword">return</span> <span class="string">"¡Construyamos algo increíble!"</span>;
+  }
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN HABILIDADES -->
+  <section id="habilidades" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Mis Habilidades</h2>
+      <p class="section-subtitle">Tecnologías principales con las que trabajo día a día</p>
+
+      <div class="skills-grid" id="skills-container">
+        <div class="skill-card">
+          <div class="skill-info">
+            <span>HTML5 Semántico</span>
+            <span>95%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="95%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-info">
+            <span>CSS3 / Flexbox / Grid</span>
+            <span>90%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="90%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-info">
+            <span>JavaScript (ES6+)</span>
+            <span>85%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="85%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-info">
+            <span>Diseño Responsivo y UI</span>
+            <span>88%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="88%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PROYECTOS -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <h2 class="section-title">Proyectos Destacados</h2>
+      <p class="section-subtitle">Filtra por categoría para explorar mi trabajo</p>
+
+      <!-- Filtros -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="web">Desarrollo Web</button>
+        <button class="filter-btn" data-filter="app">Aplicaciones</button>
+        <button class="filter-btn" data-filter="ui">Diseño UI/UX</button>
+      </div>
+
+      <!-- Galería -->
+      <div class="projects-grid">
+        <article class="project-card" data-category="web">
+          <div class="project-img" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+            <span>E-Commerce Moderno</span>
+          </div>
+          <div class="project-body">
+            <span class="tag">Desarrollo Web</span>
+            <h3>Tienda Online Responsiva</h3>
+            <p>Plataforma de comercio electrónico con carrito de compras dinámico y pasarela simulada.</p>
+            <button class="btn-link open-modal" 
+                    data-title="Tienda Online Responsiva" 
+                    data-desc="Desarrollada desde cero con HTML5, CSS Grid y JavaScript puro. Incluye filtrado de productos en tiempo real, gestión de estado del carrito en LocalStorage y diseño adaptable a móviles."
+                    data-tech="HTML5, CSS3, JavaScript, LocalStorage">
+              Ver detalles →
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="app">
+          <div class="project-img" style="background: linear-gradient(135deg, #10b981, #059669);">
+            <span>Gestor de Tareas</span>
+          </div>
+          <div class="project-body">
+            <span class="tag">Aplicaciones</span>
+            <h3>TaskMaster App</h3>
+            <p>Aplicación de productividad con organización por columnas y recordatorios visuales.</p>
+            <button class="btn-link open-modal" 
+                    data-title="TaskMaster App" 
+                    data-desc="Aplicación interactiva para organizar flujos de trabajo diarios. Permite crear, editar, priorizar y eliminar tareas con animaciones fluidas y persistencia de datos."
+                    data-tech="JavaScript ES6, DOM API, CSS Animations">
+              Ver detalles →
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ui">
+          <div class="project-img" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+            <span>Dashboard Analítico</span>
+          </div>
+          <div class="project-body">
+            <span class="tag">Diseño UI/UX</span>
+            <h3>Panel de Control Financiero</h3>
+            <p>Interfaz limpia en modo oscuro enfocada en la visualización clara de métricas.</p>
+            <button class="btn-link open-modal" 
+                    data-title="Panel de Control Financiero" 
+                    data-desc="Sistema de diseño enfocado en la accesibilidad y lectura rápida de datos financieros. Utiliza variables CSS para temas dinámicos y componentes modulares."
+                    data-tech="CSS Variables, Flexbox, UI Design">
+              Ver detalles →
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN CONTACTO -->
+  <section id="contacto" class="section bg-alt">
+    <div class="container contact-container">
+      <h2 class="section-title">Contáctame</h2>
+      <p class="section-subtitle">¿Tienes una idea o proyecto en mente? Escríbeme.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" placeholder="Ej. Ana García" required>
+          <small class="error-msg" id="name-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" placeholder="ana@ejemplo.com" required>
+          <small class="error-msg" id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Mensaje (<span id="char-count">0</span>/300)</label>
+          <textarea id="message" rows="4" maxlength="300" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+          <small class="error-msg" id="message-error"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+        <div id="form-success" class="form-success">¡Mensaje enviado con éxito! Te responderé pronto.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Tu Nombre. Creado con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- VENTANA MODAL -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="close-modal">&times;</button>
+      <h3 id="modal-title">Título del Proyecto</h3>
+      <p id="modal-desc">Descripción detallada del proyecto.</p>
+      <div class="modal-tech">
+        <strong>Tecnologías:</strong> <span id="modal-tech"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Enlace a nuestro archivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
